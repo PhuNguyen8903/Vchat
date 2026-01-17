@@ -1,0 +1,126 @@
+/* Fullscreen center */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #eef1f6;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card wrapper */
+.login-card {
+  width: 390px;
+  background: #fff;
+  padding: 36px 32px;
+  border-radius: 16px;
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+/* Form group */
+.form-group {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+}
+
+.form-group input {
+  width: 90%;
+  height: 44px;
+  border: 1px solid #d1d5db;
+  background: #fafafa;
+  color : black;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+  outline: none;
+}
+
+/* Error message */
+.error-message {
+  width: 100%;
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Login button */
+.login-btn {
+  width: 100%;
+  height: 44px;
+  background: #2563eb;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-top: 8px;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Google Sign-In */
+.GGsigin {
+  width: 20%;
+  height: 40px;
+  background: rgb(255, 255, 255);
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  transition: 0.2s;
+}
+
+.GGsigin:hover {
+  background: #2662da;
+}
+
+.GGsigin img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Register */
+.register-link {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #444;
+}
+
+.register-link a {
+  color: #2563eb;
+  font-weight: 600;
+}

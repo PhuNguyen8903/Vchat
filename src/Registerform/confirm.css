@@ -1,0 +1,68 @@
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.wrapper-login {
+  position: fixed;    
+  top: 0;
+  left: 0;
+  width: 100vw;         
+  height: 100vh;        
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f6f7;
+  z-index: 9999;       
+}
+
+
+.wrapper-login form {
+  width: 380px;
+  max-width: 95%;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  text-align: center;
+  box-sizing: border-box;
+  color: black;
+}
+
+
+.wrapper-login h1 {
+  margin: 0 0 18px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+
+.input-box { margin-bottom: 14px; }
+.input-box input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  box-sizing: border-box;
+}
+
+.Loginbtn, .GGsigin {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+.Loginbtn { background-color: #1877f2; color:#fff; }
+.GGsigin  { background-color: #444; color:#fff; }
+
+
+@media (max-width: 420px) {
+  .wrapper-login form { padding: 20px; width: 92%; }
+}
